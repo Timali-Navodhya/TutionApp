@@ -1,0 +1,82 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/addStudentRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dark_admin_background"
+    tools:context=".admin.AddStudentActivity">
+
+    <!-- Semi-transparent dark overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC000000" />
+
+    <!-- Main container -->
+    <LinearLayout
+        android:id="@+id/container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_margin="24dp"
+        android:background="@drawable/rounded_dark_box"
+        android:elevation="8dp">
+
+        <!-- Student Icon -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/ic_student"
+            android:layout_marginBottom="16dp"
+            app:tint="#FFFFFF" />
+
+        <!-- Heading -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Register New Student"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Email Input -->
+        <EditText
+            android:id="@+id/studentEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📧 Email"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0B0B0"
+            android:backgroundTint="#FFFFFF"
+            android:inputType="textEmailAddress"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Password Input -->
+        <EditText
+            android:id="@+id/studentPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="🔒 Password"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#B0B0B0"
+            android:backgroundTint="#FFFFFF"
+            android:inputType="textPassword"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Register Button -->
+        <Button
+            android:id="@+id/registerStudentBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="➕ Register Student"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#388E3C"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</RelativeLayout>

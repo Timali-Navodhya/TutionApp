@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.TuitionApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Light colors -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:editTextColor">@color/black</item>
+    </style>
+
+    <style name="Theme.TuitionApp" parent="Base.Theme.TuitionApp" />
+</resources>

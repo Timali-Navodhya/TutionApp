@@ -1,0 +1,111 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/studentRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dark_student_background"
+    tools:context=".student.StudentActivity">
+
+    <!-- Dim overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC000000" />
+
+    <!-- Content Card -->
+    <LinearLayout
+        android:id="@+id/studentContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_margin="24dp"
+        android:background="@drawable/rounded_dark_box"
+        android:elevation="8dp">
+
+        <!-- Profile Icon -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/ic_student"
+            android:tint="#FFFFFF"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Welcome Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome, Student!"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Functional Buttons -->
+        <Button
+            android:id="@+id/btnViewAttendance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 View Attendance"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnViewResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 View Results"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnViewAssignments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📚 View Assignments"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnSubmitAssignment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✍️ Submit Assignment"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔔 Notifications"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnShowQR"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🆔 Show My QR Code"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#616161"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/logoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔒 Logout"
+            android:backgroundTint="#D32F2F"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+    </LinearLayout>
+</RelativeLayout>

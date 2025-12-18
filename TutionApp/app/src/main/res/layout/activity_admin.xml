@@ -1,0 +1,92 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/adminRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dark_admin_background"
+    tools:context=".admin.AdminActivity">
+
+    <!-- Dark transparent overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#CC000000" />
+
+    <!-- Main container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_margin="24dp"
+        android:background="@drawable/rounded_dark_box"
+        android:elevation="6dp">
+
+        <!-- Profile/Admin Image -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/ic_admin"
+            android:tint="#FFFFFF"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Welcome Text -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome, Admin!"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Buttons with icons -->
+        <Button
+            android:id="@+id/btnAddStudent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👨‍🎓 Add Student"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnAddTeacher"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="👩‍🏫 Add Teacher"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnAssignCourse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📚 Assign Course"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnViewReports"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📊 View Reports"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#424242"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Logout Button -->
+        <Button
+            android:id="@+id/logoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔒 Logout"
+            android:backgroundTint="#D32F2F"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardBackgroundColor="#1E1E1E"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <!-- Icon -->
+        <ImageView
+            android:id="@+id/imgSubmission"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/ic_submission"
+            android:contentDescription="Submission Icon" />
+
+        <!-- Submission Info -->
+        <TextView
+            android:id="@+id/txtSubmissionName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Student Submission"
+            android:textColor="@color/white"
+            android:layout_marginStart="16dp"
+            android:layout_weight="1"
+            android:textSize="16sp" />
+
+        <!-- Download Button -->
+        <ImageView
+            android:id="@+id/btnDownload"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_download"
+            android:contentDescription="Download Submission" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Required Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TuitionApp"
+        tools:targetApi="31">
+        <activity
+            android:name=".teacher.SendNotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.SubmissionViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.StudentQRActivity"
+            android:exported="false" /> <!-- ZXing QR Scanner Activity (MUST-HAVE for QR to work) -->
+        <activity
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/zxing_CaptureTheme"
+            tools:replace="android:screenOrientation" /> <!-- Your app activities -->
+        <activity android:name=".teacher.CaptureActivityPortrait" />
+        <activity
+            android:name=".student.NotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.SubmitAssignmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.ViewAssignmentsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.ViewResultsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.ViewAttendanceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.QRScanActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.UploadResultsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.UploadMaterialActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.UploadAssignmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AssignCourseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddTeacherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddStudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.ReportsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.StudentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".teacher.TeacherActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" /> <!-- Launcher activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
